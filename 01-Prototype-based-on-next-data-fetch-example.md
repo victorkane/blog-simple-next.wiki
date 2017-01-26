@@ -31,7 +31,7 @@ We have three pages, each built from composable, reusable child components:
 
 ####  [Build a static version with placeholder data #2](https://github.com/victorkane/blog-simple-next/issues/2)
 
-The [zeit/nextgram] example is a good example of a static placeholder site.
+The [zeit/nextgram](https://github.com/zeit/nextgram) example is a good example of a static placeholder site.
 
 Let's
 

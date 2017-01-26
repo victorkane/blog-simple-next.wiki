@@ -1,14 +1,24 @@
 ### Iniciando un proyecto con Next.js
 
+#### Averiguar versiones de Next.js
+
+```
+npm view next dist-tags
+{ latest: '1.2.3', beta: '2.0.0-beta.19' }
+```
+
+
 #### Crear una carpeta para el proyecto, inicializar el proyecto JavaScript
 
 ```
 mkdir blog-simple
 cd blog-simple
 npm init -y
-npm install --save next
+npm install --save next@2.0.0-beta.19
 npm install --save-dev babel-eslint standard
 ```
+
+`latest` or 'beta' dist-tags may or may not be appropriate.
 
 Es importante no instalar `Next.js` globalmente, sino localmente para cada proyecto; de esa manera ningún proyecto queda con dependencias a versiones específicas.
 
