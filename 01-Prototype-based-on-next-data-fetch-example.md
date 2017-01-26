@@ -4,7 +4,7 @@
 
 ### Issue documentation
 
-##### [Thinking in React analysis and design for each page #1](https://github.com/victorkane/blog-simple-next/issues/1)
+#### [Thinking in React analysis and design for each page #1](https://github.com/victorkane/blog-simple-next/issues/1)
 
 The [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.html) documentation page encourages the practice of breaking down the UI into a component hierarchy in order to discover the composable structure of an app. Five steps are enumerated, which we will roughly follow in the issues forming part of this project:
 
@@ -28,3 +28,13 @@ We have three pages, each built from composable, reusable child components:
     * header
     * content
     * footer
+
+####  [Build a static version with placeholder data #2](https://github.com/victorkane/blog-simple-next/issues/2)
+
+The [zeit/nextgram] example is a good example of a static placeholder site.
+
+Let's
+
+- [ ] Create pages
+- [ ] Create required placeholder components
+- [ ] Put in enough data to give our prototype basic functionality
