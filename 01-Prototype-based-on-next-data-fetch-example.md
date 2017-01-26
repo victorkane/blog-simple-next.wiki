@@ -14,14 +14,14 @@ The [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.
 * Step 4: Identify Where Your State Should Live
 * Step 5: Add Inverse Data Flow
 
-We have three pages, each composed of child components:
+We have three pages, each built from composable, reusable child components:
 
 * home
     * header
     * posts
     * footer
 * post
-    * header
+    * heade
     * post
     * footer
 * about
