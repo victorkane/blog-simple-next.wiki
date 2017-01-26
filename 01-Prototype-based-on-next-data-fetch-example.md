@@ -6,4 +6,25 @@
 
 ##### [Thinking in React analysis and design for each page #1](https://github.com/victorkane/blog-simple-next/issues/1)
 
-The [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.html) documentation page encourages the practice of breaking down the UI into a component hierarchy in order to discover the composable structure of an app.
+The [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.html) documentation page encourages the practice of breaking down the UI into a component hierarchy in order to discover the composable structure of an app. Five steps are enumerated, which we will roughly follow in the issues forming part of this project:
+
+* Step 1: Break The UI Into A Component Hierarchy
+* Step 2: Build A Static Version in React
+* Step 3: Identify The Minimal (but complete) Representation Of UI State
+* Step 4: Identify Where Your State Should Live
+* Step 5: Add Inverse Data Flow
+
+We have three pages, each composed of child components:
+
+* home
+    * header
+    * posts
+    * footer
+* post
+    * header
+    * post
+    * footer
+* about
+    * header
+    * content
+    * footer
