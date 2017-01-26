@@ -8,7 +8,7 @@ cd blog-simple
 npm init -y
 npm install --save next
 npm install --save-dev babel-eslint standard
-``` 
+```
 
 Es importante no instalar `Next.js` globalmente, sino localmente para cada proyecto; de esa manera ningún proyecto queda con dependencias a versiones específicas.
 
@@ -23,7 +23,7 @@ Es importante no instalar `Next.js` globalmente, sino localmente para cada proye
   }
 ```
 
-El script `dev` puede quedarse como `"dev": "next"` a secas si no hace falta el uso de ningún puerto en especial. 
+El script `dev` puede quedarse como `"dev": "next"` a secas si no hace falta el uso de ningún puerto en especial.
 
 #### Crear un repo local con git
 
@@ -54,7 +54,10 @@ git remote add origin git@github.com:victorkane/blog-simple-next.git
 git push -u origin master
 ```
 
+#### Prototipos iterativos
 
+* [[01 Prototype based on next data-fetch example]]
 
+#### [01 Prototype based on next data-fetch example](https://github.com/victorkane/blog-simple-next/projects/1)
 
-
+##### [Thinking in React analysis and design for each page #1](https://github.com/victorkane/blog-simple-next/projects/1)
