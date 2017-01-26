@@ -57,7 +57,3 @@ git push -u origin master
 #### Prototipos iterativos
 
 * [[01 Prototype based on next data-fetch example]]
-
-#### [01 Prototype based on next data-fetch example](https://github.com/victorkane/blog-simple-next/projects/1)
-
-##### [Thinking in React analysis and design for each page #1](https://github.com/victorkane/blog-simple-next/projects/1)
