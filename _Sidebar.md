@@ -3,3 +3,4 @@
     * [[Introducción a Next.js]]
     * [[Corriendo los ejemplos]]
     * [[Un simple blog]]
+        * [[01 Prototype based on next data-fetch example]]

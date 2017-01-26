@@ -4,8 +4,4 @@
 
 ### Issue documentation
 
-##### [Thinking in React analysis and design for each page #1](https://github.com/victorkane/blog-simple-next/projects/1)
-
-
-
-
+##### [Thinking in React analysis and design for each page #1](https://github.com/victorkane/blog-simple-next/issues/1)
