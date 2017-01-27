@@ -38,3 +38,5 @@ Let's
 - [ ] Create pages
 - [ ] Create required placeholder components
 - [ ] Put in enough data to give our prototype basic functionality
+    - [ ] Custom server to handle parametrized `/blog/:id`, even for this simple example
+- [ ] Apply built-in next styled-jsx css (basic-css example)
