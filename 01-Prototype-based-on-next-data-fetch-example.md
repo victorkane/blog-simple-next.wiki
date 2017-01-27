@@ -21,7 +21,7 @@ We have three pages, each built from composable, reusable child components:
     * posts
     * footer
 * post
-    * heade
+    * header
     * post
     * footer
 * about
@@ -33,10 +33,38 @@ We have three pages, each built from composable, reusable child components:
 
 The [zeit/nextgram](https://github.com/zeit/nextgram) example is a good example of a static placeholder site.
 
+##### Note on parameterized routing
+
+Even though this is a simple example, we do need parameterized routing on the `post` page. We adopt a solution along the lines followed in the [next example for parameterized routing](https://github.com/zeit/next.js/tree/master/examples/parameterized-routing). See also the [custom-server](https://github.com/zeit/next.js/tree/master/examples/custom-server), etc., examples.
+
+> What we are doing in server.js is matching any route with the pattern /blog/:id and then passing the id as a parameter to the pages/blog.js page.
+
+The following steps must be observed:
+
+* Install `path-match` as a dependency.
+* Use a custom server, so from now on we have to start with `node server.js` instead of `next`. Change npm scripts accordingly.
+* Add logic for route matching specifying query parameters.
+* On the client side, add Link href/as pairs to create "clean urls" from url query; for example:
+
+    <Link href={'/post/?id=' + clave} as={'/post/' + clave}><a>{post}</a></Link>
+
+```
+"scripts": {
+  "_dev": "next -p 5117",
+  "dev": "node server.js",
+  "build": "next build",
+  "_start": "NODE_ENV=production next start",
+  "start": "NODE_ENV=production node server.js",
+  "lint": "standard",
+  "test": "echo \"Error: no test specified\" && exit 1"
+},
+```
+
 Let's
 
 - [ ] Create pages
 - [ ] Create required placeholder components
 - [ ] Put in enough data to give our prototype basic functionality
     - [ ] Custom server to handle parametrized `/blog/:id`, even for this simple example
+    - [ ] Change
 - [ ] Apply built-in next styled-jsx css (basic-css example)
