@@ -118,3 +118,10 @@ title:  Rocky Mountain Egg
 body:   Rocky Mountain toast, A.K.A. bird's nest, cowboy eggs, egg-in-the-hole, eggs in a blanket, the Elephant Egg Bagel, frog in a hole, gas house eggs, moon eggs, and one-eyed monster.
 new:    false
 ```
+
+#### [Use data-fetch method to get data for each page and individual post #4](https://github.com/victorkane/blog-simple-next/issues/4)
+
+- [ ] Use data-fetch example method for `index` page
+- [ ] Use data-fetch example method to get individual post by index from `api/post/:id
+    - [ ] Add API to content server
+    - [ ] Add call to `post` page
