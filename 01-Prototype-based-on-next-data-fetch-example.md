@@ -187,3 +187,5 @@ router.get('/post/:id', function (req, res) {
 ```
 
 * Add method to `post` page
+
+And we're done!
