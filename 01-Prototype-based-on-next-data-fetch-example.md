@@ -127,6 +127,15 @@ new:    false
     - [ ] Add API to content server
     - [ ] Add call to `post` page
 
+##### Cors headers from content server
+
+```
+var cors = require('cors');
+
+var app = express()
+app.use(cors());
+```
+
 ##### [data-fetch example](https://github.com/zeit/next.js/tree/master/examples/data-fetch)
 
 Code from example `index` page
