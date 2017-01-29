@@ -66,3 +66,7 @@ Let's
 - [ ] Create required placeholder components
 - [ ] Put in enough data to give our prototype basic functionality
 - [ ] Apply built-in next styled-jsx css (basic-css example) for individual posts
+
+####  [Create simple version of content server with /api/post API #3](https://github.com/victorkane/blog-simple-next/issues/3)
+
+Simple server running on another port:
