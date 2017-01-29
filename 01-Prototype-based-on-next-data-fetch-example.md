@@ -121,7 +121,41 @@ new:    false
 
 #### [Use data-fetch method to get data for each page and individual post #4](https://github.com/victorkane/blog-simple-next/issues/4)
 
+- [ ] Make sure content server returns CORS headers
 - [ ] Use data-fetch example method for `index` page
 - [ ] Use data-fetch example method to get individual post by index from `api/post/:id
     - [ ] Add API to content server
     - [ ] Add call to `post` page
+
+##### [data-fetch example](https://github.com/zeit/next.js/tree/master/examples/data-fetch)
+
+Code from example `index` page
+
+```
+static async getInitialProps () {
+  // eslint-disable-next-line no-undef
+  const res = await fetch('https://api.github.com/repos/zeit/next.js')
+  const json = await res.json()
+  return { stars: json.stargazers_count }
+```
+
+So we need to do the following:
+
+* `npm install --save isomorphic-fetch`
+* add the following code to `pages/index.js`
+
+```
+...
+import 'isomorphic-fetch'
+...
+
+static async getInitialProps () {
+  // eslint-disable-next-line no-undef
+  const res = await fetch('http://reactpathways.org:5217/api/post')
+  const json = await res.json()
+  return { posts: json }
+  // console.log("posts", posts)
+}
+```
+
+If you get "TypeError: Failed to fetch" it's because "the server isn't returning the CORs headers". See [FETCH IS THE NEW XHR](https://gauntface.com/blog/2015/02/11/fetch-is-the-new-xhr)
