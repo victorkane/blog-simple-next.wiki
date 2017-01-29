@@ -155,16 +155,35 @@ So we need to do the following:
 
 ```
 ...
+import Link from 'next/prefetch'   // instead of next/link
 import 'isomorphic-fetch'
 ...
-
 static async getInitialProps () {
   // eslint-disable-next-line no-undef
   const res = await fetch('http://reactpathways.org:5217/api/post')
   const json = await res.json()
   return { posts: json }
-  // console.log("posts", posts)
 }
+...
 ```
 
 If you get "TypeError: Failed to fetch" it's because "the server isn't returning the CORs headers". See [FETCH IS THE NEW XHR](https://gauntface.com/blog/2015/02/11/fetch-is-the-new-xhr)
+
+Now that we have support for using the data-fetch example method for `index` page to list posts, let's add support for getting individual post by id from `api/post/:id
+
+We need to:
+
+* Add GET api `/api/post/:id` to obtain a single post by `id` to content server
+
+```
+router.get('/post/:id', function (req, res) {
+    var id = req.params.id
+    var post = posts.find(function (post) {
+        return post.id == id;
+    })
+    res.send(post);
+});
+
+```
+
+* Add method to `post` page
