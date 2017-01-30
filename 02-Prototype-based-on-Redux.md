@@ -26,22 +26,18 @@ to:
 
 To review this, we need to see (following [sequence in Redux docs](redux.js.org/docs/advanced/)):
 
-
 * State shape (see below)
-* Actions
-* Reducers
-* Store creation
+* Actions and Reducers
+* Store (`createStore` enhanced with `applyMiddleware` to handle asynchronous data flow) 
 * <App><Provider>...</Provider></App>
 * Container components
 * Presentational components
 
 ### Design state
 
-To copy an object ($r.state) in the console:
+We take into account that there is a separate state for each ./page !
 
-* Right click on the object and "Store as Global Object". ...
-* in the console, type: JSON.stringify(temp1)
-* At this point you will see the entire json object as string that you can copy/paste.
+#### Examples to follow
 
 State from next redux example is very simple, no shape really:
 
@@ -61,10 +57,29 @@ State from async redux example (sketch of state shape):
             *  isFetching: false
             *  items: Array[26]
             *  lastupdated: 1485799288675
-    * selectedRedit: "frontend"
+    * selectedSubredit: "frontend"
+
+### Make branch proto-redux
+
+``` 
+git checkout -b proto-redux
+``` 
+
+#### Actions and Reducers
+
+With the State shape already defined we can create the actions and reducers.
+
+#### Commit and Push new branch
+
+```
+commit -a "initial actions"
+git push -u origin proto-redux
+```
+
+#### Create Store and link up with home page (app)
 
 
-Make branch proto-redux to work on
+
 
 Useful since these examples are created with "create-react-app", a non-universal precursor to next.js:
 
