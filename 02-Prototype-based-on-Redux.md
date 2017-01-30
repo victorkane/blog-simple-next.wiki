@@ -24,6 +24,16 @@ to:
 
     "start": "PORT=5117 react-scripts start"
 
+To review this, we need to see (following [sequence in Redux docs](redux.js.org/docs/advanced/)):
+
+
+* State shape (see below)
+* Actions
+* Reducers
+* Store creation
+* <App><Provider>...</Provider></App>
+* Container components
+* Presentational components
 
 ### Design state
 
@@ -33,8 +43,25 @@ To copy an object ($r.state) in the console:
 * in the console, type: JSON.stringify(temp1)
 * At this point you will see the entire json object as string that you can copy/paste.
 
-State from async example:
+State from next redux example is very simple, no shape really:
 
+{ lastUpdate: 1485802293134, light: true }
+
+State from async redux example (sketch of state shape):
+
+* state
+    * postsByReddit
+        * frontend
+            *  didInvalidate: false
+            *  isFetching: false
+            *  items: Array[26]
+            *  lastupdated: 1485799288675
+        * reactjs
+            *  didInvalidate: false
+            *  isFetching: false
+            *  items: Array[26]
+            *  lastupdated: 1485799288675
+    * selectedRedit: "frontend"
 
 
 Make branch proto-redux to work on
