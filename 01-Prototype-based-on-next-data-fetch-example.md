@@ -188,6 +188,16 @@ router.get('/post/:id', function (req, res) {
 
 * Add method to `post` page
 
-Make branch `proto-data-fetch`
+If you have not already done so, make sure work is pushed to repo as branch `proto-data-fetch
+
+```
+git status
+git checkout -b proto-data-fetch
+git push -u origin proto-data-fetch
+```
+
+Then leave things ready for next prototype:
+
+    git checkout master
 
 And we're done!
