@@ -4,3 +4,4 @@
     * [[Corriendo los ejemplos]]
     * [[Un simple blog]]
         * [[01 Prototype based on next data-fetch example]]
+        * [[02 Prototype based on Redux]]
