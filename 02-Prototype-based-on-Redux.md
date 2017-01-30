@@ -33,9 +33,7 @@ To review this, we need to see (following [sequence in Redux docs](redux.js.org/
 * Container components
 * Presentational components
 
-### Design state
-
-We take into account that there is a separate state for each ./page !
+### Design state shape while implementing actions and reducers
 
 #### Examples to follow
 
@@ -58,6 +56,25 @@ State from async redux example (sketch of state shape):
             *  items: Array[26]
             *  lastupdated: 1485799288675
     * selectedSubredit: "frontend"
+
+### Roll our own for the blog prototype
+
+We take into account that there is a separate state for each ./page !
+
+In the data-fetch example, the getInitialProps static function created something like the following:
+
+* posts
+    *  isFetching: false
+    *  lastupdated: 1485799288675
+    *  posts: Array[5]
+        * 0
+            * id
+            * title
+            * body
+            * userid
+            * new
+        * 1
+        * ...
 
 ### Make branch proto-redux
 
