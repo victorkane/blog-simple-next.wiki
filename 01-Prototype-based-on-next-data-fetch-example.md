@@ -188,4 +188,6 @@ router.get('/post/:id', function (req, res) {
 
 * Add method to `post` page
 
+Make branch `proto-data-fetch`
+
 And we're done!
