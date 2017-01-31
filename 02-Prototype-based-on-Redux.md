@@ -83,14 +83,22 @@ git checkout -b proto-redux
 git push -u origin proto-redux
 ``` 
 
-### Actions and Reducers
+### Using Redux in our example
 
-With the State shape already defined we can create the actions and reducers.
+With the State shape already defined, our first attempt is to base ourselves on the lessons learnt in the Next.js `with-redux` example reviewed above, and lay out the following as a course to follow:
 
-### Create Store and link up with home page (app)
+*  `./store.js` will actually contain dispatchable action(s) and reducer(s), as well as handling store creation 
+*  The `./pages/index.js` and `./pages/post.js` become containers (the static `./pages/about.js` remains the same). They also wrap each mini-app ("page" as chunks are called in Next) with the Redux `<Provider>` component.
+*  `./components/posts.js` and `./components/post.js` will split off the rendering presentational components.
 
-### App `<App><Provider>...</Provider></App>`
+One more point: In the [react-redux api doc](https://github.com/reactjs/react-redux/blob/master/docs/api.md#inject-dispatch-and-every-field-in-the-global-state) there is a strong admonition against injecting dispatch and every field in the global state with
 
-### Container components
+     export default connect(state => state)(TodoApp)
 
-### Presentational components
+> Don’t do this! It kills any performance optimizations because TodoApp will rerender after every action.
+It’s better to have more granular connect() on several components in your view hierarchy that each only
+listen to a relevant slice of the state.
+
+However, since each `pages` chunk is actually already split up as a mini-spa, the warning is unnecessary. So we won't have a more granular connect()!
+
+
