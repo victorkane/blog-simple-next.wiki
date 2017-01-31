@@ -29,7 +29,7 @@ To review this, we need to see (following [sequence in Redux docs](redux.js.org/
 * State shape (see below)
 * Actions and Reducers
 * Store (`createStore` enhanced with `applyMiddleware` to handle asynchronous data flow) 
-* <App><Provider>...</Provider></App>
+* App `<App><Provider>...</Provider></App>`
 * Container components
 * Presentational components
 
@@ -80,24 +80,17 @@ In the data-fetch example, the getInitialProps static function created something
 
 ``` 
 git checkout -b proto-redux
+git push -u origin proto-redux
 ``` 
 
-#### Actions and Reducers
+### Actions and Reducers
 
 With the State shape already defined we can create the actions and reducers.
 
-#### Commit and Push new branch
+### Create Store and link up with home page (app)
 
-```
-commit -a "initial actions"
-git push -u origin proto-redux
-```
+### App `<App><Provider>...</Provider></App>`
 
-#### Create Store and link up with home page (app)
+### Container components
 
-
-
-
-Useful since these examples are created with "create-react-app", a non-universal precursor to next.js:
-
-[Using 'create-react-app with a Server, reading from a local database'](https://www.fullstackreact.com/articles/using-create-react-app-with-a-server/)
+### Presentational components
