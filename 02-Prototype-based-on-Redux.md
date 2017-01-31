@@ -83,7 +83,7 @@ git checkout -b proto-redux
 git push -u origin proto-redux
 ``` 
 
-### Using Redux in our example
+### Using Redux in our prototype
 
 With the State shape already defined, our first attempt is to base ourselves on the lessons learnt in the Next.js `with-redux` example reviewed above, and lay out the following as a course to follow:
 
@@ -100,5 +100,3 @@ It’s better to have more granular connect() on several components in your view
 listen to a relevant slice of the state.
 
 However, since each `pages` chunk is actually already split up as a mini-spa, the warning is unnecessary. So we won't have a more granular connect()!
-
-
