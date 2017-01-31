@@ -87,7 +87,7 @@ git push -u origin proto-redux
 
 With the State shape already defined, our first attempt is to base ourselves on the lessons learnt in the Next.js `with-redux` example reviewed above, and lay out the following as a course to follow:
 
-*  `./store.js` will actually contain dispatchable action(s) and reducer(s), as well as handling store creation 
+*  `./store.js` does NOT need actually contain dispatchable action(s), but will contain (probably a single) reducer, as well as handling store creation; we'll create a separate actions directory. 
 *  The `./pages/index.js` and `./pages/post.js` become containers (the static `./pages/about.js` remains the same). They also wrap each mini-app ("page" as chunks are called in Next) with the Redux `<Provider>` component.
 *  `./components/posts.js` and `./components/post.js` will split off the rendering presentational components.
 
@@ -109,7 +109,10 @@ However, since each `pages` chunk is actually already split up as a mini-spa, th
 npm install --save redux react-redux redux-thunk
 ```
 
-* Create initial version of `store.js`
+* Create actions in their own folder
+* Create initial version of `store.js`, but one for each mini-app. To the extent that each store includes a single reducer, there may be no need for `combineReducers`
+    * `stores/home-store.js`
+    * `stores/post-store.js`
 * Change `pages` to chunk containers and app creators
 * Create `./components/*` presentational components
 * There is no fifth step :)
