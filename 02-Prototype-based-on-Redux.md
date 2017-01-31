@@ -100,3 +100,16 @@ It’s better to have more granular connect() on several components in your view
 listen to a relevant slice of the state.
 
 However, since each `pages` chunk is actually already split up as a mini-spa, the warning is unnecessary. So we won't have a more granular connect()!
+
+### Steps
+
+* First, install redux, react-redux and redux-thunk middleware
+
+```bash
+npm install --save redux react-redux redux-thunk
+```
+
+* Create initial version of `store.js`
+* Change `pages` to chunk containers and app creators
+* Create `./components/*` presentational components
+* There is no fifth step :)
